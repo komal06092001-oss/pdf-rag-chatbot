@@ -7,4 +7,5 @@ langchain-groq
 faiss-cpu
 pypdf
 python-dotenv
-langchain-google-genai
+langchain-huggingface
+sentence-transformers
